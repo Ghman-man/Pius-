@@ -1,0 +1,123 @@
+@import url();
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;}
+
+    body{
+        background-color: rgb(4, 2, 20);
+
+    }
+    a{
+        color: white;
+        text-decoration: none;
+    }
+    .navbar{
+        position: fixed;
+        left:0;
+        top:0;
+        width: 100%;
+        padding: 25px 9%;
+        
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 1000;
+    }
+    .navbar .logo { 
+        font-size: 40px;
+        font-weight: 800;
+    }
+    .navbar ul {
+        display: flex;
+        
+    }
+    .navbar ul li{
+        list-style: none;
+        margin-left: 35px;
+    }
+    .navbar ul li a{
+        font-size: 21px;
+        font-weight: 500;
+        
+    }
+    .navbar ul li a:hover,
+    .navbar ul li a.active  {
+        color:#7cf03d;
+        
+        transition: all 0.3s ease;
+    }
+   .home{
+    display:flex;
+    align-items: center;
+    height: 100vh;
+    padding: 60px 9% 0;
+    color: aliceblue;
+   }
+.home-info h1{
+    font-size: 55px;
+}
+.home-info h2{
+    font-size: 32px;
+    margin-top: -10px;
+}
+.home-info p{
+    font-size: 20px;
+    margin: 20px 0;
+    line-height: 1.8;
+    color: rgb(189, 189, 189);
+}
+.Download-CV{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.Download-CV a{
+    padding: 15px 3px;
+    background: #7cf03d;
+    border-radius: 100px;
+    box-shadow: 0 5px 15px rgba(49, 247, 49, 0.4);
+    font-size: 15px;
+    color: black;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.Download-CV a:hover{
+    background: #7cf03d;
+    box-shadow: 0 0 10px #7cf03d;
+    transition: all 0.3s ease;
+}
+.Download-CV i{
+   display: inline-flex;
+    font-size: 28px;
+    color:#7cf03d ;
+    padding: 2px;
+   border: 3px solid #7cf03d;
+    border-radius: 50%;
+    margin: 0 5px;
+}
+.Download-CV i:hover {
+    background: #7cf03d;
+    color : black; 
+    box-shadow: 0 0 10px #7cf03d;
+    transition: all 0.3s ease;
+}
+.image{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.image img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #7cf03d;
+    box-shadow: 0 0 20px #7cf03d;
+}
