@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nick's Beef Jerky business</title>
+  <style>
+    :root {
+      --bg: #e9e3cd;     /* light tan page */
+      --bar: #b52421;    /* red nav bar */
+      --bar-hover: #8f1c19;
+      --text: #ffffff;   /* white links */
+      --title: #101010;  /* dark heading */
+      --maxw: 980px;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+    }
+
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 24px; }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: 42px;
+      color: var(--title);
+      font-weight: 800;
+      letter-spacing: .3px;
+    }
+
+    nav {
+      background: var(--bar);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    nav a {
+      display: block;
+      padding: 12px 24px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    nav a:hover, nav a:focus { background: var(--bar-hover); }
+
+    /* optional page sections so the links go somewhere */
+    section { padding: 40px 0; }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <h1>Nick's Beef Jerky business</h1>
+
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#products">Products</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- demo content targets -->
+  <main class="wrap">
+    <section id="home"><h2>Home</h2><p>Welcome to our jerky shop!</p></section>
+    <section id="about"><h2>About</h2><p>Our story and mission.</p></section>
+    <section id="contact"><h2>Contact</h2><p>Email: hello@jerky.example</p></section>
+    <section id="products"><h2>Products</h2><p>Check out our flavors.</p></section>
+  </main>
+</body>
+</html>

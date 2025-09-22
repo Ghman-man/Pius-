@@ -1,0 +1,86 @@
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #1f242d;
+  color: #ebf0f4;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Form Container */
+.registration-form {
+  background: #2a2f3d;
+  padding: 30px 25px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;  /* keeps it nice on big screens */
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+.registration-form h1 {
+  margin-bottom: 20px;
+  color: #7cf03d;
+  font-size: 1.8rem;
+}
+
+/* Form Labels */
+.registration-form label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* Inputs */
+.registration-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #444;
+  border-radius: 5px;
+  background: #1f242d;
+  color: #fff;
+  font-size: 15px;
+}
+
+/* Input Focus Effect */
+.registration-form input:focus {
+  outline: none;
+  border: 1px solid #7cf03d;
+  box-shadow: 0 0 5px #7cf03d;
+}
+
+/* Button */
+.registration-form button {
+  width: 100%;
+  padding: 12px;
+  background: #7cf03d;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #1f242d;
+  transition: 0.3s;
+}
+
+.registration-form button:hover {
+  background: #6ae030;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 500px) {
+  .registration-form {
+    padding: 20px;
+    max-width: 90%;
+  }
+
+  .registration-form h1 {
+    font-size:1.5rem;
+}
+}
